@@ -1,0 +1,21 @@
+{
+  "schema": "chemclaw.protocol.v2",
+  "protocol_id": "zif8_screen_v1",
+  "mode": "simulation",
+  "stock_refs": ["ZN-STOCK", "L-STOCK", "WATER"],
+  "working_liquids_mM": [32, 64, 80],
+  "working_volume_uL": 3000,
+  "matrix": {
+    "ligand_to_zinc": [8, 12, 16],
+    "reaction_volume_uL": 1000,
+    "zinc_working_volume_uL": 500
+  },
+  "process": {
+    "addition_order": ["water", "ligand", "zinc_working"],
+    "aging_seconds": 1800,
+    "sampling_window_seconds": 3600,
+    "transport_during_aging": "stationary",
+    "open_transport_policy": "validated_upright_service_route"
+  },
+  "sampling": {"all_samples": true, "aliquot_uL": 100, "diluent_uL": 900, "archive_both": true}
+}

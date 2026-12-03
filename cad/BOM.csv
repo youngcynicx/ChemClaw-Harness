@@ -1,0 +1,18 @@
+part_id,item,quantity,reference,interface,source
+TB01,T-slot table,1,1200 x 1200 mm top; 48 mm slab; 850 mm nominal height,30 mm pitch estimated,configs/layouts/grid.json
+R01,FAIRINO FR3 right and RGI rotary tool,1,Frozen E relative base and tool geometry,200 mm nominal flange-to-TCP,baseline/e_runtime/chem-real-to-sim/sim
+R02,FAIRINO FR3 left and ADP tool,1,Frozen E relative base and tool geometry,250 mm nominal flange-to-TCP,baseline/e_runtime/chem-real-to-sim/sim
+DK01,Standard fixed Dock,8,192 x 115 x 10 mm; 6 mm pins,Standard round/slot carrier,baseline/e_runtime/chem-real-to-sim/sim/standard_dock.json
+CR01,Standard movable carrier,5,192 x 115 x 8 mm plus edge grasp block,Legacy keyed mount and rack locators,baseline/e_runtime/chem-real-to-sim/sim/standard_dock.json
+M01/M02,Two-pocket 20 mL stock inserts,2,192 x 115 x 4 mm slab; 14.7 mm pocket half-width,Four 8.4 mm locator through bores,cad/generated/stock2.stl
+M03,Three-pocket 20 mL working-liquid insert,1,192 x 115 x 4 mm slab; 14.7 mm pocket half-width,Four 8.4 mm locator through bores,cad/generated/work3.stl
+M04/M05,Nine-pocket 2 mL inserts,2,192 x 115 x 4 mm slab; 6.1 mm pocket half-width,Four 8.4 mm locator through bores,cad/generated/sample9.stl
+F01,Parallel clamp mount and two sliding pads,1,36 mm bottle support; 105 x 61 mm housing footprint,Open-lid neck and RGI top approaches,cad/generated/clamp_mount.stl
+F01-P,Clamp sliding pad geometry,2,6 x 6 x 8 mm contact face envelope; 25 mm nominal travel,PGE-style transverse fixture,cad/generated/clamp_pad.stl
+F02,Six-location cap parking plate,1,136 x 95 x 25 mm nominal; 52 x 42 mm pitch,Indexed horizontal support plane,cad/generated/cap_parking.stl
+F03,Clean tip rack,1,124 x 86 mm; 12 x 8 locations at 9 mm pitch,Slot IDs 1–96,cad/generated/tip_rack.stl
+F04-T,Tip catch basin,1,111 x 84 mm; 12 x 8 nominal waste locations,Waste slots 1–96,cad/generated/tip_waste.stl
+F04-L,Liquid waste basin,1,107 x 92 mm nominal; 2 mm sidewalls,Separate liquid account,cad/generated/liquid_waste.stl
+V20,20 mL glass vial and independent lid,6,27.2 mm body diameter; 60 mm capped height,Frozen nominal glass/cap assets,baseline/e_runtime/chem-real-to-sim/sim/assets/workcell
+V02,2 mL glass vial and independent lid,18,11.5 mm body diameter; 37 mm capped height,Frozen nominal glass/cap assets,baseline/e_runtime/chem-real-to-sim/sim/assets/workcell
+TP01,Nominal disposable tip,96,38 mm visible length; 3.1 mm hub radius,ADP nozzle and indexed clean/waste support,configs/module_registry.json

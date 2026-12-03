@@ -1,0 +1,21 @@
+{
+  "schema":"chemclaw.workcell-layout.v3",
+  "layout_id":"services",
+  "label":"Concentrated decapping service",
+  "extends":"grid",
+  "docks":{
+    "D0":{"xy_mm":[-23,-155],"role":"operation","yaw_deg":0},
+    "D1":{"xy_mm":[-16,7],"role":"operation","yaw_deg":0},
+    "D2":{"xy_mm":[-36,160],"role":"operation","yaw_deg":0},
+    "D3":{"xy_mm":[-33,324],"role":"operation","yaw_deg":0},
+    "D4":{"xy_mm":[232,-305],"role":"storage","yaw_deg":0},
+    "D5":{"xy_mm":[194,295],"role":"storage","yaw_deg":0},
+    "D6":{"xy_mm":[238,449],"role":"storage","yaw_deg":0},
+    "D7":{"xy_mm":[393,-80],"role":"buffer","yaw_deg":0}
+  },
+  "stations":{
+    "clamp":{"xyz_mm":[205,-11,36]},
+    "cap_parking":{"xyz_mm":[214,-125,25]}
+  },
+  "placements":{"M01":"D3","M02":"D0","M03":"D4","M04":"D1","M05":"D7"}
+}

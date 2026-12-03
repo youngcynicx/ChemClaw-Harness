@@ -1,0 +1,9 @@
+# Campaign protocol
+
+`configs/protocols/zif8_screen.json` is the v0.3 ZIF-8 precursor simulation fixture. The compiler accepts `chemclaw.protocol.v2` input and emits `chemclaw.campaign.plan.v2`. `full` keeps the three working liquids and all 18 experiment vessels. `mini` keeps W32, S01–S03 and C01 active, with the other physical vessels present in the scene. Both share the timed-operation and volume guards. The nominal two vial types are 20 mL and 2 mL.
+
+Source liquids, sample names, physical vials, and fitted caps have separate identifiers. `ready_at_s` and `deadline_s` are relative to the committed metal–ligand contact. Workflows may choose a different declared addition order as long as the volumes fit the simulated ledger. Each positive transfer is split into balanced strokes at 25–1000 µL. A clean tip is allocated per stroke. The final tip of the last transfer into a sample may mix that same sample and is then discarded. Contacted tips cannot return to a clean source. The 25 µL floor and other device parameters are nominal simulation settings.
+
+Group dependencies are explicit, and partially committed groups resume from their actual step cursor. Physical steps resolve positions from the current workspace layout and reject occupied, unknown or stale states. Dynamic relocations preserve bottle/slot identity and only move closed racks with active aging constraints respected. Gate 2 additionally tests the extended time window and resulting readbacks before full-size operation.
+
+`project` is the CLI ledger-oracle entry point. It runs the operation/accounting transitions on a prediction using a synthetic clock. `run` requires independently checked MuJoCo trajectories and physical readback. Nominal conservation and dose matching are checked separately from measured chemistry.

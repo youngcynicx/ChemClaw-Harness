@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6f4">
+  <title>ChemClaw Harness · MuJoCo 工作台</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到工作区</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="ChemClaw 概览">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="12" fill="currentColor"/>
+          <path d="M12 12l18 18m1-18L13 30m9-11v15m-7-7h14" stroke="#dcece0" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="22" cy="22" r="3.8" fill="#a9cfb1"/>
+        </svg>
+        <span><strong>ChemClaw</strong><small>Harness v0.3</small></span>
+      </a>
+      <nav class="view-nav" aria-label="工作台导航">
+        <a href="#overview" data-view="overview" aria-current="page"><span data-icon="grid"></span>运行概览</a>
+        <a href="#live" data-view="live"><span data-icon="camera"></span>实时画面</a>
+        <a href="#workspace" data-view="workspace"><span data-icon="layout"></span>空间布局</a>
+        <a href="#samples" data-view="samples"><span data-icon="vial"></span>样品档案</a>
+        <a href="#inventory" data-view="inventory"><span data-icon="box"></span>物料库存</a>
+        <a href="#activity" data-view="activity"><span data-icon="activity"></span>事件记录</a>
+        <a href="#report" data-view="report"><span data-icon="file"></span>运行报告</a>
+      </nav>
+      <div class="sidebar-status">
+        <span class="server-icon" data-icon="server"></span>
+        <div><strong>本机仿真服务</strong><small id="sidebar-connection">正在连接</small></div>
+      </div>
+    </aside>
+    <div class="body-shell">
+      <header class="topbar">
+        <div class="breadcrumb">双臂湿实验 <span aria-hidden="true">/</span> <strong id="breadcrumb">运行概览</strong></div>
+        <div class="topbar-meta">
+          <span class="mode-label"><span data-icon="chip"></span> MuJoCo 仿真</span>
+          <span class="pill connection" id="connection" data-tone="pending" role="status"><i></i><span>正在连接</span></span>
+        </div>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="page-heading">
+          <div><h1 id="page-title">运行概览</h1><p id="page-context">ZIF-8 前驱体梯度与配方筛选</p></div>
+          <div class="run-picker"><label for="run-select">当前运行</label><select id="run-select" disabled><option value="">选择运行</option></select></div>
+        </div>
+        <div id="notice" class="notice" hidden role="alert"></div>
+        <div id="stale" class="notice stale" hidden role="status"></div>
+
+        <section id="launch" class="panel launch" aria-label="协议与运行控制">
+          <form id="launch-form" class="launch-form">
+            <label class="select-field">实验协议<select name="protocol_id" required disabled><option value="">等待服务</option></select></label>
+            <label class="select-field">初始布局<select name="layout_id" required disabled><option value="">等待服务</option></select></label>
+            <label class="select-field">任务规模<select name="profile" required disabled><option value="">等待服务</option></select></label>
+            <div class="launch-actions">
+              <button class="button button-outline" type="button" id="check-run" disabled><span data-icon="check"></span>配方预检</button>
+              <button class="button button-primary" type="submit" id="start-run" disabled><span data-icon="play"></span>启动仿真</button>
+            </div>
+          </form>
+          <details id="compile-details" hidden><summary id="compile-summary">配方预检</summary><div id="compile-content"></div></details>
+        </section>
+
+        <section id="run-status" class="panel runbar" hidden aria-label="运行状态">
+          <div class="runbar-meta"><span class="pill run-state" id="run-state"><i></i><span></span></span><strong id="run-id"></strong><span id="run-phase" class="quiet"></span></div>
+          <div class="control-actions" aria-label="运行控制">
+            <button class="button button-outline" type="button" data-control="pause" disabled><span data-icon="pause"></span>暂停</button>
+            <button class="button button-outline" type="button" data-control="resume" disabled><span data-icon="play"></span>继续</button>
+            <button class="button button-danger" type="button" data-control="stop" disabled><span data-icon="stop"></span>停止</button>
+          </div>
+        </section>
+
+        <section id="workspace-main" aria-label="工作台内容">
+          <div id="overview-content"></div>
+          <div class="monitor-grid" id="monitor-grid">
+            <article class="panel monitor" id="live-card" aria-labelledby="live-title">
+              <header class="panel-head">
+                <div><span class="eyebrow"><span class="dot"></span>MuJoCo</span><h2 id="live-title">仿真画面</h2></div>
+                <div id="camera-switch" class="segmented" role="group" aria-label="仿真视角">
+                  <button type="button" data-camera="overview" aria-pressed="true">全景</button>
+                  <button type="button" data-camera="overhead" aria-pressed="false">俯视</button>
+                  <button type="button" data-camera="clamp" aria-pressed="false">旋盖</button>
+                </div>
+              </header>
+              <figure class="live-frame">
+                <img id="live-image" alt="当前所选 MuJoCo 仿真相机的画面" hidden>
+                <div id="frame-empty" class="frame-empty"><span data-icon="camera"></span><strong>等待仿真画面</strong><p>启动或选择已有运行后查看。</p></div>
+              </figure>
+              <div id="frame-meta" class="frame-meta"><span>帧 · —</span><span>事件 · —</span></div>
+              <div id="arm-status" class="arm-status"></div>
+            </article>
+            <article class="panel monitor" id="workspace-card" aria-labelledby="workspace-title">
+              <header class="panel-head">
+                <div><span class="eyebrow"><span data-icon="layout"></span>空间状态</span><h2 id="workspace-title">工作台俯视图</h2></div>
+                <span class="panel-meta">table_v03</span>
+              </header>
+              <div id="workspace-map" class="workspace-map"><div class="empty">选择运行后显示台面与安装位置。</div></div>
+              <div id="workspace-meta" class="workspace-meta"></div>
+            </article>
+          </div>
+          <div id="detail-content"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <template id="empty-template"><div class="empty">请选择一个运行以查看记录。</div></template>
+  <noscript><div class="notice">此工作台需要 JavaScript 连接本机 MuJoCo 仿真服务。</div></noscript>
+</body>
+</html>

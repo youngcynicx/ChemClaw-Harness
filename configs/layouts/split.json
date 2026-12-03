@@ -1,0 +1,19 @@
+{
+  "schema":"chemclaw.workcell-layout.v3",
+  "layout_id":"split",
+  "label":"Storage-segregated and restricted",
+  "extends":"grid",
+  "docks":{
+    "D0":{"xy_mm":[-25,-157],"role":"operation","yaw_deg":0},
+    "D1":{"xy_mm":[-33,-5],"role":"operation","yaw_deg":0},
+    "D2":{"xy_mm":[-26,145],"role":"operation","yaw_deg":0},
+    "D3":{"xy_mm":[-34,325],"role":"operation","yaw_deg":0},
+    "D4":{"xy_mm":[230,-326],"role":"storage","yaw_deg":0},
+    "D5":{"xy_mm":[249,282],"role":"storage","yaw_deg":0},
+    "D6":{"xy_mm":[244,470],"role":"storage","yaw_deg":0},
+    "D7":{"xy_mm":[395,-86],"role":"buffer","yaw_deg":0}
+  },
+  "placements":{"M01":"D0","M02":"D3","M03":"D4","M04":"D2","M05":"D6"},
+  "unavailable_docks":["D7"],
+  "obstacles":[{"id":"blocked_D7", "xyz_mm":[378,-86,0], "size_mm":[125,82,106]}]
+}

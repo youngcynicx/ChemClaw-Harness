@@ -1,0 +1,25 @@
+{
+  "schema": "chemclaw.device-profiles.v1",
+  "adp1000_sim": {
+    "evidence": "estimated",
+    "min_uL": 25,
+    "max_uL": 1000,
+    "stock_dead_volume_uL": 50,
+    "process_dead_volume_uL": 25,
+    "mix_uL": 100,
+    "mix_cycles": 3,
+    "aspirate_uL_s": 125,
+    "dispense_uL_s": 200,
+    "clean_tip_capacity": 96,
+    "minimum_spare_tips": 8,
+    "tip_waste_capacity": 96,
+    "liquid_waste_capacity_uL": 20000
+  },
+  "planning": {
+    "max_layout_candidates": 16,
+    "max_preflights_per_group": 360,
+    "max_relocations": 4,
+    "audit_workers": 8,
+    "method": "B2"
+  }
+}

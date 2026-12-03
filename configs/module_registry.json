@@ -1,0 +1,22 @@
+{
+  "schema": "chemclaw.module-registry.v2",
+  "dock_interface": "ChemClaw Dock v0.1",
+  "patterns": {
+    "stock2": {"spec_id":"20ml", "plate_size_mm":[192,115,4], "slots_mm":{"1":[-37,0,12], "2":[37,0,12]}, "bore_radius_mm":14.7, "collar_height_mm":3},
+    "work3": {"spec_id":"20ml", "plate_size_mm":[192,115,4], "slots_mm":{"1":[-56,0,12], "2":[0,0,12], "3":[56,0,12]}, "bore_radius_mm":14.7, "collar_height_mm":3},
+    "sample9": {"spec_id":"2ml", "plate_size_mm":[192,115,4], "slots_mm":{"1":[-49,-33,12], "2":[0,-33,12], "3":[49,-33,12], "4":[-49,0,12], "5":[0,0,12], "6":[49,0,12], "7":[-49,33,12], "8":[0,33,12], "9":[49,33,12]}, "bore_radius_mm":6.1, "collar_height_mm":0.8}
+  },
+  "vial_specs": {
+    "20ml": {"capacity_uL":20000, "body_diameter_mm":27.2, "mouth_diameter_mm":21.0, "capped_height_mm":60.0, "cap_diameter_mm":29.0, "cap_height_mm":15.0, "glass_height_mm":58.0, "shoulder_mm":44.1, "wall_mm":1.25, "bottom_mm":2.2, "cap_center_mm":52.5, "vial_grasp_z_m":0.0555, "cap_grasp_z_m":0.0525, "thread_turn_rad":12.566370614359172, "thread_lift_m":0.006},
+    "2ml": {"capacity_uL":2000, "body_diameter_mm":11.5, "mouth_diameter_mm":8.6, "capped_height_mm":37.0, "cap_diameter_mm":13.2, "cap_height_mm":9.2, "glass_height_mm":35.1, "shoulder_mm":27.7, "wall_mm":0.75, "bottom_mm":1.3, "cap_center_mm":32.4, "vial_grasp_z_m":0.0326, "cap_grasp_z_m":0.0324, "thread_turn_rad":9.42477796076938, "thread_lift_m":0.0037}
+  },
+  "modules": {
+    "M01": {"pattern":"stock2", "spec_id":"20ml", "role":"stock", "vials":["V-ZN-STOCK","V-WATER"]},
+    "M02": {"pattern":"stock2", "spec_id":"20ml", "role":"stock", "vials":["V-L-STOCK",null]},
+    "M03": {"pattern":"work3", "spec_id":"20ml", "role":"work", "vials":["V-W32","V-W64","V-W80"]},
+    "M04": {"pattern":"sample9", "spec_id":"2ml", "role":"reaction", "vials":["V-S01","V-S02","V-S03","V-S04","V-S05","V-S06","V-S07","V-S08","V-S09"]},
+    "M05": {"pattern":"sample9", "spec_id":"2ml", "role":"characterization", "vials":["V-C01","V-C02","V-C03","V-C04","V-C05","V-C06","V-C07","V-C08","V-C09"]}
+  },
+  "tip": {"count":96, "length_mm":38, "shaft_radius_mm":1.5, "hub_radius_mm":3.1, "hub_height_mm":5, "socket_insertion_mm":4},
+  "cap_parking_count": 6
+}

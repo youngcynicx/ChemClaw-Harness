@@ -1,0 +1,15 @@
+.agent-main { max-width: 1280px; }
+.agent-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 14px; }
+.agent-panel { padding: 18px; margin-bottom: 14px; display: grid; align-content: start; gap: 10px; }
+.agent-panel form { display: grid; gap: 10px; }
+.agent-panel form label { font-size: 1.18rem; font-weight: 700; }
+textarea { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #cbdad0; background: #fbfcfb; color: var(--ink); font: inherit; resize: vertical; }
+.agent-panel code { overflow-wrap: anywhere; }
+.members-grid { display: grid; gap: 10px; }
+div.member { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+progress { display: block; width: 100%; accent-color: var(--accent); margin: 6px 0; }
+.artifact-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.trace-list { margin: 0; padding-left: 22px; }
+.trace-list li { padding: 3px 0; overflow-wrap: anywhere; }
+.agent-panel > button { justify-self: start; }
+@media (max-width: 740px) { .agent-grid { grid-template-columns: 1fr; } }

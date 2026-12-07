@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChemClaw Agent · MuJoCo 工作台</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/agent.css">
+  <script type="module" src="/agent.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <strong>ChemClaw Harness</strong>
+    <span class="pill" data-tone="ok">MuJoCo 离线仿真</span>
+  </header>
+  <main class="agent-main">
+    <div class="page-heading"><div><h1>实验工作台</h1></div>
+      <label class="run-picker">运行记录<select id="runs"><option value="">选择运行</option></select></label>
+    </div>
+    <div id="error" class="notice" role="alert" hidden></div>
+    <div class="agent-grid">
+      <section class="panel agent-panel">
+        <form id="request-form">
+          <label for="request">实验需求</label>
+          <textarea id="request" rows="4" maxlength="4000" required placeholder="在 MuJoCo 中运行完整 ZIF-8 筛选。"></textarea>
+          <div class="launch-actions">
+            <button class="button button-primary" name="action" value="run">运行并交付</button>
+            <button class="button button-outline" name="action" value="plan">仅规划</button>
+          </div>
+        </form>
+      </section>
+      <section class="panel agent-panel">
+        <h2>模型配置</h2>
+        <label class="select-field">配置档<select id="model-profile"><option value="default">默认配置</option></select></label>
+        <p id="model-status" class="quiet" aria-live="polite"></p>
+        <p>默认配置读取 <code>configs/model.local.json</code>。本机 <code>configs/model-profiles/</code> 中的配置可在此切换。</p>
+        <button id="model-test" class="button button-outline" type="button">测试连接</button>
+      </section>
+    </div>
+    <section id="feedback" hidden>
+      <div class="panel agent-panel">
+        <div class="runbar-meta"><h2>运行反馈</h2><span class="pill" id="status" aria-live="polite"></span><code id="run-id"></code></div>
+        <p id="phase" class="quiet"></p>
+        <div id="members"></div>
+        <div id="artifacts" class="artifact-list"></div>
+      </div>
+      <div class="agent-grid">
+        <section class="panel agent-panel"><h2>计划与资源预检</h2><div id="plan"></div></section>
+        <section class="panel agent-panel"><h2>Agent 工具与录像进度</h2><ol id="trace" class="trace-list"></ol></section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

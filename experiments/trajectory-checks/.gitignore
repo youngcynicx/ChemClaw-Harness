@@ -1,0 +1,16 @@
+# Keep new workspaces, agent state, input models and large outputs local.
+/runs/
+/simulation/study/model/
+/simulation/study/raw/
+/simulation/study/derived/
+/simulation/study/logs/
+/simulation/study/code/overlay.diff
+/simulation/reference/
+/simulation/paper/
+/simulation/tmp/
+/simulation/00_evidence/
+/simulation/REPRODUCTION_WORKSPACE.txt
+*.json.gz
+*.stl
+*.STL
+*.mjcf

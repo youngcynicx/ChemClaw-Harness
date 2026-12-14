@@ -1,0 +1,50 @@
+case,run_id,event,child,group,local,C,G_inc,G,outcome,reason,step,kind,vial_id,moves,layout_M01_to_M05
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,5,1,WORK-01,1,1,2,2,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1,03126
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,7,1,WORK-01,2,2,2,4,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5,05126
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,9,1,WORK-01,3,3,2,6,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5,03156
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,12,1,WORK-01,4,4,3,9,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M04>D4,03146
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,15,1,WORK-01,5,5,3,12,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M02>D4,04126
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,18,1,WORK-01,6,6,3,15,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-01-open_vial,open_vial,V-W32,M01>D1 M03>D0,13026
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,19,1,WORK-01,7,7,1,16,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M02>D5 M03>D3,05326
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,20,1,WORK-01,8,8,1,17,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M04>D5 M03>D2,03256
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,22,1,WORK-01,9,9,2,19,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M01>D3,35126
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,24,1,WORK-01,10,10,2,21,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M04>D4,05146
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,26,1,WORK-01,11,11,2,23,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M01>D2,23156
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,28,1,WORK-01,12,12,2,25,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M02>D4,04156
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,35,1,WORK-01,13,13,7,32,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-04-open_vial,open_vial,V-ZN-STOCK,M03>D1 M04>D4 M03>D2,03246
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,39,1,WORK-01,14,14,4,36,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M04>D4 M01>D2,23146
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,46,1,WORK-01,15,15,7,43,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-04-open_vial,open_vial,V-ZN-STOCK,M03>D1 M02>D4 M03>D3,04326
+d0_xm30-B1-E-3-360-16,ZIF8-5627225ACC004EDD,50,1,WORK-01,16,16,4,47,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M02>D4 M01>D3,34126
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,5,1,WORK-01,1,1,2,2,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1,03126
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,7,1,WORK-01,2,2,2,4,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5,05126
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,9,1,WORK-01,3,3,2,6,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5,03156
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,12,1,WORK-01,4,4,3,9,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M04>D4,03146
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,15,1,WORK-01,5,5,3,12,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M02>D4,04126
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,18,1,WORK-01,6,6,3,15,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-01-open_vial,open_vial,V-W32,M01>D1 M03>D0,13026
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,19,1,WORK-01,7,7,1,16,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M02>D5 M03>D3,05326
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,20,1,WORK-01,8,8,1,17,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M04>D5 M03>D2,03256
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,22,1,WORK-01,9,9,2,19,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M01>D3,35126
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,24,1,WORK-01,10,10,2,21,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M04>D4,05146
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,26,1,WORK-01,11,11,2,23,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M01>D2,23156
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,28,1,WORK-01,12,12,2,25,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M02>D4,04156
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,35,1,WORK-01,13,13,7,32,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-04-open_vial,open_vial,V-ZN-STOCK,M03>D1 M04>D4 M03>D2,03246
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,39,1,WORK-01,14,14,4,36,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M04>D4 M01>D2,23146
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,46,1,WORK-01,15,15,7,43,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-04-open_vial,open_vial,V-ZN-STOCK,M03>D1 M02>D4 M03>D3,04326
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,50,1,WORK-01,16,16,4,47,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,V-W32,M03>D1 M02>D4 M01>D3,34126
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,53,1,WORK-01,17,17,3,50,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-3,relocate_module,,M01>D1 M03>D0 M02>D5,15026
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,56,1,WORK-01,18,18,3,53,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-3,relocate_module,,M01>D1 M03>D0 M04>D5,13056
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,60,1,WORK-01,19,19,4,57,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-01-open_vial,open_vial,V-W32,M01>D1 M03>D0 M04>D4,13046
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,64,1,WORK-01,20,20,4,61,rejected,vial support has no reachable 24 mm approach clearance,WORK-01-01-open_vial,open_vial,V-W32,M01>D1 M03>D0 M02>D4,14026
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,66,1,WORK-01,21,21,2,63,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M01>D1 M02>D5 M03>D3,15326
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,68,1,WORK-01,22,22,2,65,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M01>D1 M04>D5 M03>D2,13256
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,69,1,WORK-01,23,23,1,66,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M02>D5 M03>D3 M04>D4,05346
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,70,1,WORK-01,24,24,1,67,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M02>D5 M01>D3 M03>D0,35026
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,71,1,WORK-01,25,25,1,68,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M04>D5 M03>D2 M02>D4,04256
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,72,1,WORK-01,26,26,1,69,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M04>D5 M01>D2 M03>D0,23056
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,74,1,WORK-01,27,27,2,71,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M01>D3 M04>D4,35146
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,76,1,WORK-01,28,28,2,73,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M04>D4 M03>D2,05246
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,78,1,WORK-01,29,29,2,75,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M02>D5 M04>D4 M01>D2,25146
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,80,1,WORK-01,30,30,2,77,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M01>D2 M02>D4,24156
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,82,1,WORK-01,31,31,2,79,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M02>D4 M03>D3,04356
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,84,1,WORK-01,32,32,2,81,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,,M03>D1 M04>D5 M02>D4 M01>D3,34156
+d0_xm30-B1-E-3-360-44,ZIF8-D4A642AA6C7C4BE3,153,1,WORK-01,33,33,67,148,selected,selected,,,,M03>D1 M04>D4 M03>D2 M01>D1,13246

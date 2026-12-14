@@ -1,0 +1,115 @@
+{
+  "end": "2026-12-14T05:24:27+08:00",
+  "input_inventory_sha256": "6701b59743cb6ddb22c9dfbb33f4302d3edb2380abaebc3db1560b0ea6febac4",
+  "mujoco": "3.5.0",
+  "numpy": "2.5.5",
+  "overlay": {
+    "L": {
+      "G_C_A": [
+        813,
+        13,
+        88
+      ],
+      "S18": {
+        "fields_checked": 28,
+        "n": 1
+      },
+      "S19": {
+        "fields_checked": 260,
+        "n": 13
+      },
+      "S20": {
+        "fields_checked": 968,
+        "n": 88
+      },
+      "S21": {
+        "fields_checked": 462,
+        "n": 66
+      },
+      "selected_sha256": "95d1b5d114fd2182efb0c45ad775884856f5c66ccc382143505824d8cd32eaf7"
+    },
+    "P": {
+      "G_C_A": [
+        105,
+        13,
+        91
+      ],
+      "S18": {
+        "fields_checked": 28,
+        "n": 1
+      },
+      "S19": {
+        "fields_checked": 260,
+        "n": 13
+      },
+      "S20": {
+        "fields_checked": 1001,
+        "n": 91
+      },
+      "S21": {
+        "fields_checked": 462,
+        "n": 66
+      },
+      "selected_sha256": "95d1b5d114fd2182efb0c45ad775884856f5c66ccc382143505824d8cd32eaf7"
+    },
+    "excluded_fields": [
+      "cache_hit",
+      "elapsed_s",
+      "hits"
+    ]
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "release": {
+    "L": {
+      "G_C_A": [
+        813,
+        13,
+        88
+      ],
+      "S18": {
+        "fields_checked": 27,
+        "n": 1
+      },
+      "S19": {
+        "fields_checked": 260,
+        "n": 13
+      },
+      "S20": {
+        "fields_checked": 968,
+        "n": 88
+      },
+      "S21": {
+        "fields_checked": 462,
+        "n": 66
+      },
+      "selected_sha256": "95d1b5d114fd2182efb0c45ad775884856f5c66ccc382143505824d8cd32eaf7"
+    },
+    "excluded_fields": [
+      "cache_hit",
+      "elapsed_s",
+      "hits",
+      "overlay_sha256"
+    ],
+    "nominal": {
+      "G_C_A": [
+        360,
+        7,
+        12
+      ],
+      "first_six": {
+        "fields_checked": 114,
+        "n": 6
+      },
+      "reason": "budget_exhausted"
+    }
+  },
+  "release_unchanged": true,
+  "scripts": {
+    "anchors.py": "bf0c674b8fc9ee8fcd3030655f43161e314d287d58d038ff81ae9a131112f39b",
+    "prepare.py": "25f058ace58604010f0e828cf501258e14ea29b22f24145da42755867332b230",
+    "roots.py": "cee98354b0b47ffab7b07e7c92b2b1e84c1d41228287682c8bb4088fcc26e294",
+    "summarize.py": "b74886d4aad141e68990c831b9ea89213842da04634090193e6e00a41e8f71be"
+  },
+  "simulator_files": 139,
+  "start": "2026-12-14T04:53:41+08:00"
+}

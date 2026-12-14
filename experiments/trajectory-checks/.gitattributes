@@ -1,0 +1,9 @@
+# Frozen simulator exports contain both LF and CRLF. Their byte digests are checked.
+data/** -text
+simulation/study/code/** -text
+simulation/analysis/run_stages.py -text
+simulation/analysis/recover_pump.py -text
+simulation/same_host_check/** -text
+figures/*.png binary
+viewer/*.html text eol=lf
+tools/** text eol=lf

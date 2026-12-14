@@ -1,0 +1,15 @@
+label,source_run,after_event,requested,layer,condition,done_count,root_done_count,child_done_count,normal_admission,expected,observed,unchanged_assignments,replay_exact
+relocation_only,ZIF8-794790C1CB1D41F6,53,WORK-01,combined,clean,1,0,0,1,allow,allow,1,1
+first_opening,ZIF8-794790C1CB1D41F6,55,WORK-01,combined,clean,2,1,1,0,scheduler_block,scheduler_block,1,1
+first_opening,ZIF8-794790C1CB1D41F6,55,WORK-01,store_only,clean,2,1,1,0,schedule_replacement_requires_unstarted_group,schedule_replacement_requires_unstarted_group,1,1
+other_roots_done,ZIF8-794790C1CB1D41F6,825,CHAR-03,combined,clean,267,0,0,1,allow,allow,1,1
+other_roots_done,ZIF8-794790C1CB1D41F6,825,CHAR-03,combined,pending,267,0,0,1,schedule_replacement_requires_unstarted_group,schedule_replacement_requires_unstarted_group,1,1
+other_roots_done,ZIF8-794790C1CB1D41F6,825,CHAR-03,combined,stale_revision,267,0,0,1,schedule_replacement_requires_unstarted_group,schedule_replacement_requires_unstarted_group,1,1
+other_roots_done,ZIF8-794790C1CB1D41F6,825,CHAR-03,combined,stale_plan,267,0,0,1,schedule_replacement_requires_unstarted_group,schedule_replacement_requires_unstarted_group,1,1
+other_roots_done,ZIF8-794790C1CB1D41F6,825,CHAR-03,combined,control,267,0,0,1,control_pending,control_pending,1,1
+unstarted_split,ZIF8-9D01C477BA5E43BB,25,WORK-01,combined,clean,0,0,0,1,allow,allow,1,1
+unstarted_split,ZIF8-9D01C477BA5E43BB,55,WORK-01.1,combined,clean,0,0,0,1,allow,allow,1,1
+finished_sibling,ZIF8-9D01C477BA5E43BB,168,WORK-01.2,combined,clean,24,21,0,0,scheduler_block,scheduler_block,1,1
+finished_sibling,ZIF8-9D01C477BA5E43BB,168,WORK-01.2,store_only,clean,24,21,0,0,allow,allow,1,1
+finished_sibling,ZIF8-9D01C477BA5E43BB,234,WORK-01.3,combined,clean,45,42,0,0,scheduler_block,scheduler_block,1,1
+finished_sibling,ZIF8-9D01C477BA5E43BB,234,WORK-01.3,store_only,clean,45,42,0,0,allow,allow,1,1

@@ -1,0 +1,36 @@
+case,run_id,event,child,group,local,C,G_inc,G,outcome,reason,step,kind,vial_id,moves,layout_M01_to_M05
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,4,1,WORK-01,1,1,28,28,rejected,"no checked direct, raised or bounded-detour route reached the target",WORK-01-27-dispense,dispense,V-W80,M03>D0,31026
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,5,1,WORK-01,2,2,29,57,rejected,"no checked direct, raised or bounded-detour route reached the target",WORK-01-27-dispense,dispense,V-W80,M03>D0 M04>D5,31056
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,6,1,WORK-01,3,3,29,86,rejected,"no checked direct, raised or bounded-detour route reached the target",WORK-01-27-dispense,dispense,V-W80,M03>D0 M02>D5,35026
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,7,1,WORK-01,4,4,29,115,rejected,"no checked direct, raised or bounded-detour route reached the target",WORK-01-27-dispense,dispense,V-W80,M03>D0 M02>D4,34026
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,8,1,WORK-01,5,5,29,144,rejected,"no checked direct, raised or bounded-detour route reached the target",WORK-01-27-dispense,dispense,V-W80,M03>D0 M04>D4,31046
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,10,1,WORK-01,6,6,65,209,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M04>D5 M03>D2,31256
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,12,1,WORK-01,7,7,65,274,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,,M02>D5 M03>D1,35126
+perm_3120-B1-L-3-360-16,ZIF8-E03DB19A2D454A8B,79,1,WORK-01,8,8,65,339,selected,selected,,,,M01>D0 M03>D3,01326
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,6,1,WORK-01.1,1,1,47,47,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0,31026
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,9,1,WORK-01.1,2,2,48,95,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-2,relocate_module,,M03>D0 M04>D5,31056
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,12,1,WORK-01.1,3,3,48,143,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-2,relocate_module,,M03>D0 M02>D5,35026
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,16,1,WORK-01.1,4,4,48,191,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0 M02>D4,34026
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,20,1,WORK-01.1,5,5,48,239,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0 M04>D4,31046
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,22,1,WORK-01.1,6,6,48,287,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-1,relocate_module,,M04>D5 M03>D2,31256
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,24,1,WORK-01.1,7,7,48,335,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-1,relocate_module,,M02>D5 M03>D1,35126
+perm_3120-B1-L-2-360-16,ZIF8-7B6F0DC2FB9445B7,25,1,WORK-01.1,8,8,25,360,interrupted,budget_exhausted,,,,,
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,6,1,WORK-01.1,1,1,26,26,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0,31026
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,9,1,WORK-01.1,2,2,27,53,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-2,relocate_module,,M03>D0 M04>D5,31056
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,12,1,WORK-01.1,3,3,27,80,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-2,relocate_module,,M03>D0 M02>D5,35026
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,16,1,WORK-01.1,4,4,27,107,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0 M02>D4,34026
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,20,1,WORK-01.1,5,5,27,134,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0 M04>D4,31046
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,22,1,WORK-01.1,6,6,27,161,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-1,relocate_module,,M04>D5 M03>D2,31256
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,24,1,WORK-01.1,7,7,27,188,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-1,relocate_module,,M02>D5 M03>D1,35126
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,53,1,WORK-01.1,8,8,27,215,selected,selected,,,,M01>D0 M03>D3,01326
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,135,2,WORK-01.2,1,9,25,240,selected,selected,,,,,01326
+perm_3120-B1-L-1-360-16,ZIF8-3E713C0D3D664C20,207,3,WORK-01.3,1,10,19,259,selected,selected,,,,,01326
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,5,1,WORK-01.1,1,1,2,2,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0,31026
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,7,1,WORK-01.1,2,2,3,5,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-2,relocate_module,,M03>D0 M04>D5,31056
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,9,1,WORK-01.1,3,3,3,8,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-2,relocate_module,,M03>D0 M02>D5,35026
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,12,1,WORK-01.1,4,4,3,11,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0 M02>D4,34026
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,15,1,WORK-01.1,5,5,3,14,rejected,independent trajectory preflight rejected the skill,WORK-01.1-01-open_vial,open_vial,V-W32,M03>D0 M04>D4,31046
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,16,1,WORK-01.1,6,6,3,17,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-1,relocate_module,,M04>D5 M03>D2,31256
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,17,1,WORK-01.1,7,7,3,20,rejected,independent trajectory preflight rejected the skill,WORK-01.1-layout-r0-1,relocate_module,,M02>D5 M03>D1,35126
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,67,1,WORK-01.1,8,8,48,68,selected,selected,,,,M01>D0 M03>D3,01326
+perm_3120-B1-P-2-360-16,ZIF8-D344D136776C4D58,185,2,WORK-01.2,1,9,19,87,selected,selected,,,,,01326

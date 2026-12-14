@@ -1,0 +1,105 @@
+A,G,candidate,check,key,kind,layout,reason,step_id,straight_distance_m
+1,45,1,independent_audit,grid-CHAR-01-L0,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+2,90,2,independent_audit,grid-CHAR-01-L0,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+1,45,1,independent_audit,grid-CHAR-01-L1,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+2,90,2,independent_audit,grid-CHAR-01-L1,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+1,3,1,independent_audit,grid-CHAR-01-P0,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+2,6,2,independent_audit,grid-CHAR-01-P0,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+1,3,1,independent_audit,grid-CHAR-01-P1,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+2,6,2,independent_audit,grid-CHAR-01-P1,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+0,41,1,open_vial_interlock,grid-CHAR-03-L0,close_vial,06213,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+0,83,2,open_vial_interlock,grid-CHAR-03-L0,close_vial,06513,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+0,125,3,open_vial_interlock,grid-CHAR-03-L0,close_vial,06713,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+0,167,4,open_vial_interlock,grid-CHAR-03-L0,close_vial,06413,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+0,210,5,open_vial_interlock,grid-CHAR-03-L0,close_vial,06523,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+1,255,6,independent_audit,grid-CHAR-03-L0,relocate_module,06512,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+1,298,7,open_vial_interlock,grid-CHAR-03-L0,close_vial,26513,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+1,341,8,open_vial_interlock,grid-CHAR-03-L0,close_vial,06723,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+0,0,1,,grid-CHAR-03-L1,close_vial,06213,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,2,,grid-CHAR-03-L1,close_vial,06513,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,3,,grid-CHAR-03-L1,close_vial,06713,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,4,,grid-CHAR-03-L1,close_vial,06413,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,5,,grid-CHAR-03-L1,close_vial,06523,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+1,45,6,independent_audit,grid-CHAR-03-L1,relocate_module,06512,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+1,45,7,,grid-CHAR-03-L1,close_vial,26513,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+1,45,8,,grid-CHAR-03-L1,close_vial,06723,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+1,41,1,open_vial_interlock,grid-CHAR-03-P0,close_vial,06213,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+2,43,2,independent_audit,grid-CHAR-03-P0,relocate_module,06513,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+4,85,3,open_vial_interlock,grid-CHAR-03-P0,close_vial,06713,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+6,127,4,open_vial_interlock,grid-CHAR-03-P0,close_vial,06413,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+7,130,5,independent_audit,grid-CHAR-03-P0,relocate_module,06523,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+8,133,6,independent_audit,grid-CHAR-03-P0,relocate_module,06512,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+9,136,7,independent_audit,grid-CHAR-03-P0,relocate_module,26513,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+12,179,8,open_vial_interlock,grid-CHAR-03-P0,close_vial,06723,loaded open vial requires an explicitly allowed short upright route,CHAR-03-41-close_vial,0.46141382014053356
+0,0,1,,grid-CHAR-03-P1,close_vial,06213,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,2,,grid-CHAR-03-P1,close_vial,06513,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,3,,grid-CHAR-03-P1,close_vial,06713,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,4,,grid-CHAR-03-P1,close_vial,06413,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+0,0,5,,grid-CHAR-03-P1,close_vial,06523,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+1,3,6,independent_audit,grid-CHAR-03-P1,relocate_module,06512,independent trajectory preflight rejected the skill,CHAR-03-layout-r268-1,
+1,3,7,,grid-CHAR-03-P1,close_vial,26513,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+1,3,8,,grid-CHAR-03-P1,close_vial,06723,loaded_open_vial_route_screen,CHAR-03-41-close_vial,0.4614152143135292
+1,45,1,independent_audit,services-CHAR-01-L0,relocate_module,30512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+1,66,2,route_search,services-CHAR-01-L0,dispense,34210,"no checked direct, raised or bounded-detour route reached the target",CHAR-01-19-dispense,
+1,45,1,independent_audit,services-CHAR-01-L1,relocate_module,30512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+1,66,2,route_search,services-CHAR-01-L1,dispense,34210,"no checked direct, raised or bounded-detour route reached the target",CHAR-01-19-dispense,
+1,3,1,independent_audit,services-CHAR-01-P0,relocate_module,30512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+4,24,2,route_search,services-CHAR-01-P0,dispense,34210,"no checked direct, raised or bounded-detour route reached the target",CHAR-01-19-dispense,
+1,3,1,independent_audit,services-CHAR-01-P1,relocate_module,30512,independent trajectory preflight rejected the skill,CHAR-01-layout-r168-1,
+4,24,2,route_search,services-CHAR-01-P1,dispense,34210,"no checked direct, raised or bounded-detour route reached the target",CHAR-01-19-dispense,
+1,45,1,independent_audit,split-CHAR-01-L0,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+2,90,2,independent_audit,split-CHAR-01-L0,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+1,45,1,independent_audit,split-CHAR-01-L1,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+2,90,2,independent_audit,split-CHAR-01-L1,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+1,3,1,independent_audit,split-CHAR-01-P0,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+2,6,2,independent_audit,split-CHAR-01-P0,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+1,3,1,independent_audit,split-CHAR-01-P1,relocate_module,05213,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+2,6,2,independent_audit,split-CHAR-01-P1,relocate_module,03512,independent trajectory preflight rejected the skill,CHAR-01-layout-r185-1,
+2,46,1,independent_audit,split-WORK-01-L0,open_vial,03126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+4,93,2,independent_audit,split-WORK-01-L0,relocate_module,05126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+6,140,3,independent_audit,split-WORK-01-L0,relocate_module,03156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+9,187,4,independent_audit,split-WORK-01-L0,open_vial,03146,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+12,234,5,independent_audit,split-WORK-01-L0,open_vial,04126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+12,253,6,route_search,split-WORK-01-L0,dispense,13026,"no checked direct, raised or bounded-detour route reached the target",WORK-01-17-dispense,
+13,300,7,independent_audit,split-WORK-01-L0,relocate_module,05326,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+14,347,8,independent_audit,split-WORK-01-L0,relocate_module,03256,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+16,395,9,independent_audit,split-WORK-01-L0,relocate_module,35126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+18,443,10,independent_audit,split-WORK-01-L0,relocate_module,05146,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+20,491,11,independent_audit,split-WORK-01-L0,relocate_module,23156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+22,539,12,independent_audit,split-WORK-01-L0,relocate_module,04156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+2,46,1,independent_audit,split-WORK-01-L1,open_vial,03126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+4,93,2,independent_audit,split-WORK-01-L1,relocate_module,05126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+6,140,3,independent_audit,split-WORK-01-L1,relocate_module,03156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+9,187,4,independent_audit,split-WORK-01-L1,open_vial,03146,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+12,234,5,independent_audit,split-WORK-01-L1,open_vial,04126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+12,253,6,route_search,split-WORK-01-L1,dispense,13026,"no checked direct, raised or bounded-detour route reached the target",WORK-01-17-dispense,
+13,300,7,independent_audit,split-WORK-01-L1,relocate_module,05326,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+14,347,8,independent_audit,split-WORK-01-L1,relocate_module,03256,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+16,395,9,independent_audit,split-WORK-01-L1,relocate_module,35126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+18,443,10,independent_audit,split-WORK-01-L1,relocate_module,05146,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+20,491,11,independent_audit,split-WORK-01-L1,relocate_module,23156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+22,539,12,independent_audit,split-WORK-01-L1,relocate_module,04156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+2,2,1,independent_audit,split-WORK-01-P0,open_vial,03126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+4,5,2,independent_audit,split-WORK-01-P0,relocate_module,05126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+6,8,3,independent_audit,split-WORK-01-P0,relocate_module,03156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+9,11,4,independent_audit,split-WORK-01-P0,open_vial,03146,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+12,14,5,independent_audit,split-WORK-01-P0,open_vial,04126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+15,17,6,independent_audit,split-WORK-01-P0,open_vial,13026,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+16,20,7,independent_audit,split-WORK-01-P0,relocate_module,05326,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+17,23,8,independent_audit,split-WORK-01-P0,relocate_module,03256,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+19,27,9,independent_audit,split-WORK-01-P0,relocate_module,35126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+21,31,10,independent_audit,split-WORK-01-P0,relocate_module,05146,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+23,35,11,independent_audit,split-WORK-01-P0,relocate_module,23156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+25,39,12,independent_audit,split-WORK-01-P0,relocate_module,04156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+2,2,1,independent_audit,split-WORK-01-P1,open_vial,03126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+4,5,2,independent_audit,split-WORK-01-P1,relocate_module,05126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+6,8,3,independent_audit,split-WORK-01-P1,relocate_module,03156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+9,11,4,independent_audit,split-WORK-01-P1,open_vial,03146,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+12,14,5,independent_audit,split-WORK-01-P1,open_vial,04126,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+15,17,6,independent_audit,split-WORK-01-P1,open_vial,13026,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,
+16,20,7,independent_audit,split-WORK-01-P1,relocate_module,05326,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+17,23,8,independent_audit,split-WORK-01-P1,relocate_module,03256,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,
+19,27,9,independent_audit,split-WORK-01-P1,relocate_module,35126,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+21,31,10,independent_audit,split-WORK-01-P1,relocate_module,05146,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+23,35,11,independent_audit,split-WORK-01-P1,relocate_module,23156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,
+25,39,12,independent_audit,split-WORK-01-P1,relocate_module,04156,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,

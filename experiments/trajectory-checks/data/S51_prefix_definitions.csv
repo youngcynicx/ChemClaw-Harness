@@ -1,0 +1,10 @@
+layout,reference,alternative,ref_paths,alt_paths,prefix_with_step,prefix_frames,prefix_frames_and_clock,next_ref_step,next_alt_step,paired_samples,earlier,later,unchanged,mean_delta_s,lowest_delta_s,highest_delta_s
+grid,grid-B2-L0,grid-B2-P0,304,300,255,259,259,CHAR-03.1-03-open_vial,CHAR-03-03-open_vial,9,1,2,6,-14.11399264009439,-161.90656967338055,18.153989965800065
+grid,grid-B2-L0,grid-B2-L1,304,300,255,259,259,CHAR-03.1-03-open_vial,CHAR-03-03-open_vial,9,1,2,6,-14.11399264009439,-161.90656967338055,18.153989965800065
+grid,grid-B2-L0,grid-B2-P1,304,300,255,259,259,CHAR-03.1-03-open_vial,CHAR-03-03-open_vial,9,1,2,6,-14.11399264009439,-161.90656967338055,18.153989965800065
+services,services-B2-L0,services-B2-P0,298,298,298,298,298,,,9,0,0,9,0.0,0.0,0.0
+services,services-B2-L0,services-B2-L1,298,298,298,298,298,,,9,0,0,9,0.0,0.0,0.0
+services,services-B2-L0,services-B2-P1,298,298,298,298,298,,,9,0,0,9,0.0,0.0,0.0
+split,split-B2-L0,split-B2-P0,313,301,0,4,4,WORK-01.1-02-open_vial,WORK-01-02-open_vial,9,5,3,1,0.7866782509701503,-0.9541573732599318,3.5604607910322557
+split,split-B2-L0,split-B2-L1,313,313,313,313,313,,,9,0,0,9,0.0,0.0,0.0
+split,split-B2-L0,split-B2-P1,313,301,0,4,4,WORK-01.1-02-open_vial,WORK-01-02-open_vial,9,5,3,1,0.7866782509701503,-0.9541573732599318,3.5604607910322557

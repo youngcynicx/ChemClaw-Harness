@@ -1,0 +1,7 @@
+layout,gate,index,group,C,G,step,kind,reason
+stober_v041,L,2,PREP-01,1,74,PREP-01-layout-r52-1,relocate_module,independent trajectory preflight rejected the skill
+stober_v041,P,2,PREP-01,1,3,PREP-01-layout-r52-1,relocate_module,independent trajectory preflight rejected the skill
+stober_v041_swap,L,1,WORK-01,1,4,WORK-01-04-open_vial,open_vial,"no checked direct, raised or bounded-detour route reached the target"
+stober_v041_swap,L,1,WORK-01,2,58,WORK-01-layout-r0-1,relocate_module,independent trajectory preflight rejected the skill
+stober_v041_swap,P,1,WORK-01,1,4,WORK-01-04-open_vial,open_vial,"no checked direct, raised or bounded-detour route reached the target"
+stober_v041_swap,P,1,WORK-01,2,7,WORK-01-layout-r0-1,relocate_module,independent trajectory preflight rejected the skill

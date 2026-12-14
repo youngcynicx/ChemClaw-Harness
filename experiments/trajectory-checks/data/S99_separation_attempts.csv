@@ -1,0 +1,31 @@
+case,run_id,gate,C,G_inc,G,event,outcome,reason,step,kind,moves,layout_M01_to_M05,verified_before_event,opening_verified,pair_trace,pair_minimum_bound_mm,pair_passed,sample_count,measurement_s
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,1,2,2,5,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1,03126,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,2,3,5,7,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M02>D5,05126,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,3,3,8,9,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M04>D5,03156,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,4,3,11,12,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1 M04>D4,03146,2,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,5,3,14,15,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1 M02>D4,04126,2,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,6,3,17,18,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M01>D1 M03>D0,13026,2,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,7,3,20,19,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,M02>D5 M03>D3,05326,0,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,8,3,23,20,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,M04>D5 M03>D2,03256,0,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,9,4,27,22,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M02>D5 M01>D3,35126,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,10,4,31,24,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M02>D5 M04>D4,05146,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,11,4,35,26,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M04>D5 M01>D2,23156,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,12,4,39,28,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M04>D5 M02>D4,04156,1,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,13,4,43,32,rejected,Additional projected separation below 0.10 mm,WORK-01-01-open_vial,open_vial,M03>D1 M04>D4 M03>D2,03246,3,0,82e5a60519fa27b5ae4078ac7959c4778d474df439d0582622865ceb5d318f36,0.06010016420722408,0,12498,31.122766399988905
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,14,4,47,36,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1 M04>D4 M01>D2,23146,3,0,,,,,
+split-B1-Pgap-3-360-16,ZIF8-70108EDB23F1445F,P,15,66,113,104,selected,selected,,,M03>D1 M02>D4 M03>D3,04326,66,1,05e84f3821c74114cc199aebd09dac85b6cba2f35b2f8be763f7667ecc73b0f4,14.293822528084982,1,13868,33.61465979996137
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,1,64,64,6,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1,03126,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,2,65,129,9,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M02>D5,05126,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,3,65,194,12,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M04>D5,03156,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,4,65,259,16,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1 M04>D4,03146,2,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,5,65,324,20,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1 M02>D4,04126,2,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,6,29,353,21,rejected,"no checked direct, raised or bounded-detour route reached the target",WORK-01-27-dispense,dispense,M01>D1 M03>D0,13026,0,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,7,65,418,23,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,M02>D5 M03>D3,05326,0,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,8,65,483,25,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-1,relocate_module,M04>D5 M03>D2,03256,0,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,9,66,549,28,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M02>D5 M01>D3,35126,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,10,66,615,31,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M02>D5 M04>D4,05146,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,11,66,681,34,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M04>D5 M01>D2,23156,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,12,66,747,37,rejected,independent trajectory preflight rejected the skill,WORK-01-layout-r0-2,relocate_module,M03>D1 M04>D5 M02>D4,04156,1,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,13,66,813,42,rejected,Additional projected separation below 0.10 mm,WORK-01-01-open_vial,open_vial,M03>D1 M04>D4 M03>D2,03246,3,0,82e5a60519fa27b5ae4078ac7959c4778d474df439d0582622865ceb5d318f36,0.06010016420722408,0,12498,15.286671000067145
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,14,66,879,47,rejected,independent trajectory preflight rejected the skill,WORK-01-01-open_vial,open_vial,M03>D1 M04>D4 M01>D2,23146,3,0,,,,,
+split-B1-Lgap-3-1080-16,ZIF8-45EBEAE2D15D4616,L,15,66,945,115,selected,selected,,,M03>D1 M02>D4 M03>D3,04326,66,1,05e84f3821c74114cc199aebd09dac85b6cba2f35b2f8be763f7667ecc73b0f4,14.293822528084982,1,13868,17.169897800078616
